@@ -1,3 +1,4 @@
+![Logo](https://raw.githubusercontent.com/rudransh61/FreeDevs/master/logo.png)
 Welcome to FreeDevs, where we are dedicated to transforming the developer experience. Our mission is simple: to empower developers with innovative technologies and frameworks that make coding more intuitive, enjoyable, and efficient.
 
 ## Why Developer Experience Matters ? 🤷‍♀️
